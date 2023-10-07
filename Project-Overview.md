@@ -7,7 +7,7 @@ TBD: Add your project overview, including goals and motivation. Include at least
 Buildroot will be used in this project.
 
 # Hardware Platform
-This project will be run on Raspberry Pi model A. The author personally owns the platform.
+This project will be run on Raspberry Pi 1 Model A. The author personally owns the platform.
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
