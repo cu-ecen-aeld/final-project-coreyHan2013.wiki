@@ -4,12 +4,10 @@ TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+Buildroot will be used in this project.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+This project will be run on Raspberry Pi model A. The author personally owns the platform.
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
@@ -34,7 +32,7 @@ We request X additional repositories for application Y and Z.
 
 
 # Team project members:
-TBD: list members. List high level role in the project for each member
+Corey Han, the only owner of the project
 
 # Schedule Page
-[schedule](https://github.com/users/coreyHan2013/projects/1)
+Check out the updated project schedule by clinking [here](https://github.com/users/coreyHan2013/projects/1)
