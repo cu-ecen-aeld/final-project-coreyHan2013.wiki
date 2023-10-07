@@ -37,4 +37,4 @@ We request X additional repositories for application Y and Z.
 TBD: list members. List high level role in the project for each member
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[schedule](https://github.com/users/coreyHan2013/projects/1)
